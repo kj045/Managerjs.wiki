@@ -13,3 +13,5 @@ This Module is a module that helps to make global Objects and properties like da
 
   console.log($scope);
 ```
+
+You can learn more about this at [Object Manager](./Manager-Module(tags))
