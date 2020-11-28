@@ -1,5 +1,7 @@
 # Manager.js
 
+![Managerjs Logo](https://mngrjs.netlify.app/docs/favicon.png)
+
 A javascript library to manage Localstorage,Date,Cookies,Ajax/JQuery Ajax,Object Manager, 
 it includes some of the amazing javasript apis i thought are usefull,
 
