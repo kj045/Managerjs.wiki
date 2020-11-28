@@ -1,6 +1,8 @@
-# Manager.js
+# Manager.js 
 
-![Managerjs Logo](https://mngrjs.netlify.app/docs/favicon.png)
+<p align="center">
+<img src="https://mngrjs.netlify.app/docs/favicon.png" width="150px" alt="Managerjs logo"/>
+</p>
 
 A javascript library to manage Localstorage,Date,Cookies,Ajax/JQuery Ajax,Object Manager, 
 it includes some of the amazing javasript apis i thought are usefull,
