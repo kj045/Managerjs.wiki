@@ -41,7 +41,7 @@ The other one is the javascript manager though i didn't mention it before,
    Manager.exec('sayHello',"hii"); // function then arguments
    
 ```
-
+# [**Docs**](https://mngrjs.netlify.app/docs) [**Demo**](https://mngrjs.netlify.app)
 
 
 
